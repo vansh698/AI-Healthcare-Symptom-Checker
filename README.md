@@ -107,7 +107,7 @@ Below are screenshots of the Health Symptom Checker in action: input UI, progres
 - **MongoDB**: NoSQL database for storing queries
 - **Pinecone**: Vector database for RAG functionality
 - **Google Gemini**: LLM for symptom analysis
-- **Python 3.8+**
+- **Python 3.12.10+**
 
 ### Frontend
 - **React 19**: UI library
@@ -223,7 +223,7 @@ Create your `.env` file inside `/Backend`:
 
 ### Prerequisites
 
-- Python 3.8 or higher
+- Python 3.12.10 or higher
 - Node.js 16+ and npm
 - MongoDB Atlas account (or local MongoDB)
 - Pinecone account
