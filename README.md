@@ -35,7 +35,7 @@ Below are screenshots of the Health Symptom Checker in action: input UI, progres
 
 ### Fig 1 — User Information (Logged-in User)
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/bc3a8051-64e0-4c4e-8a88-895e9ec12ea1" width="100%">
+  <img src="screenshots/1-login" width="100%">
 </p>
 
 *Shows the authenticated user details at the top of the application.*
