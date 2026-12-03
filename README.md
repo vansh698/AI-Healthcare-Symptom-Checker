@@ -72,6 +72,7 @@ Below are screenshots of the Health Symptom Checker in action: input UI, progres
 
 <p align="center">
 <img src="screenshots/5-medical-conditions.png" width="100%">
+<img src="screenshots/5-pt2.png" width="100%">
 </p>
 
 *This section displays the top potential medical conditions identified by the AI based on the user’s symptoms. Each condition is ranked and includes a likelihood percentage along with a short explanation. These results are educational suggestions only and not a medical diagnosis.*
@@ -80,6 +81,7 @@ Below are screenshots of the Health Symptom Checker in action: input UI, progres
 
 <p align="center">
   <img src="screenshots/6-recommendations.png" width="100%">
+  <img src="screenshots/6-pt2.png" width="100%">
 </p>
 
 *This section shows the AI-generated recommended action steps to help the user manage their symptoms. Each action is assigned a priority level, indicating its urgency and importance. The steps include explanations under “Why this matters” to help users understand the reasoning behind each recommendation.*
