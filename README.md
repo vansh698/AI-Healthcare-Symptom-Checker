@@ -255,6 +255,7 @@ Create your `.env` file inside `/Backend`:
    GEMINI_KEY=your_gemini_key_here
    PINECONE_API=your_pinecone_api_key_here
    PINECONE_INDEX=your_index_name
+   JWT_SECRET_KEY=your_jwt_secret_key_here
 
    ```
 
